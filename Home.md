@@ -7,7 +7,10 @@ and share the results back to the teacher who asked for it.
 
 [https://docs.google.com/spreadsheets/d/1OE74rUE4zpgu9c_3ks8zuBaq-ACmWIeNKRvZNTvDsDQ/copy](https://docs.google.com/spreadsheets/d/1OE74rUE4zpgu9c_3ks8zuBaq-ACmWIeNKRvZNTvDsDQ/copy)
 
-Click the link with your Chromebook admin (often superadmin) account.
+Click the link with a delegated admin (often superadmin) account.
+However, do note that the user running the script doesn't have to be a superadmin! The delegated admin only needs to be able to change passwords, and have Groups API read access. So doesn't even need to be group admin!
+
+It's easy to create a custom admin role for this, with only password reset (with forced change) and read access to groups.
 
 Remove _Copy of_ and _- Template_ from name of spreadsheet.
 
