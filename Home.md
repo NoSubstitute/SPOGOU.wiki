@@ -1,28 +1,42 @@
 # SetPasswordOnGroupOfUsers (SPOGOU)
 
 How to set passwords on users provided only an address to a G Suite group,
-and share the results back to the teacher who asked for it.
+and share the results back to the teacher/person who asked for it.
 
 ### Link to copyable SPOGOU.
 
-[https://docs.google.com/spreadsheets/d/1OE74rUE4zpgu9c_3ks8zuBaq-ACmWIeNKRvZNTvDsDQ/copy](https://docs.google.com/spreadsheets/d/1OE74rUE4zpgu9c_3ks8zuBaq-ACmWIeNKRvZNTvDsDQ/copy)
+[https://docs.google.com/spreadsheets/d/1BkyJwVIzKlzCPb7KmeOSiQWB_iwbXft2MwYXgqGCjBk/copy](https://docs.google.com/spreadsheets/d/1BkyJwVIzKlzCPb7KmeOSiQWB_iwbXft2MwYXgqGCjBk/copy)
 
-Click the link with a delegated admin (often superadmin) account.
+You can create a copy of this and use that internally. No need to come back here again. Unless you're interested in future updated versions of the script, of course. :-)
+
+### When you want to create a list of credentials
+Click the link with a delegated admin (often superadmin) account, and create a copy of this original.
+
 However, do note that the user running the script doesn't have to be a superadmin! The delegated admin only needs to be able to change passwords, and have Groups API read access. So doesn't even need to be group admin!
 
 It's easy to create a custom admin role for this, with only password reset (with forced change) and read access to groups.
 
-Remove _Copy of_ and _- Template_ from name of spreadsheet.
+Remove _Copy of_ and _- Template_ from name of spreadsheet. Best is to name the sheet so it refers to whose credentials it will contain when it is finished.
 
-Try to run _Set password on group of users / Prepare sheets_. It should ask for authorisation.
+Run **Set password on group of users / Prepare sheets**. It should ask for authorisation.
 
-Allow access to your superadmin/CB Admin account. Else nothing will work.
+Allow access to your superadmin/Delegated Admin account. Else nothing will work.
 
 The script will run, create and prepare a number of sheets.
 
+### Nothing happened?
+If the script doesn't run after authorisation (Don't look away!), run 'Prepare sheets' again.
+
+### No change?
+If you see the script running, but you don't observe a change after the script has run (it should add four sheets/tabs at the bottom of the page), reload the entire sheet by clicking the 'refresh' button. The script will have changed the sheet.
+
 Fill in the necessary data in the **Indata** sheet.
 
-Then continue running the functions in the order they are listed. The script will move your view along to the active sheet, so you can see what is happening.
+Then run **Prepare passwords**.
+
+Check the passwords, and if they look fine, run **Set passwords**.
+
+Passwords will be set, temporarily logged in sheet Log, and the entire sheet will be shared with entered teacher. The spreadsheet will also be cleaned up and unnecessary tabs/sheets will be removed. 
 
 When you are done, you need to remove the project from the sheet. Open the Script Editor go to File menu and click Remove Project. If you don't, then the script will be available to the teacher you just shared the list with, and it will mess things up.
 
