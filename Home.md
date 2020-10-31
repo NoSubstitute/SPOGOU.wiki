@@ -4,7 +4,7 @@ How to set passwords on many users (a class or an entire school year) provided o
 
 ### Link to copyable SPOGOU.
 
-[https://docs.google.com/spreadsheets/d/1BkyJwVIzKlzCPb7KmeOSiQWB_iwbXft2MwYXgqGCjBk/copy](https://docs.google.com/spreadsheets/d/1BkyJwVIzKlzCPb7KmeOSiQWB_iwbXft2MwYXgqGCjBk/copy)
+[SPOGOU template](https://docs.google.com/spreadsheets/d/1BkyJwVIzKlzCPb7KmeOSiQWB_iwbXft2MwYXgqGCjBk/copy)
 
 You can create a copy of this and use that internally. No need to come back here again. Unless you're interested in future updated versions of the script, of course. :-)
 
