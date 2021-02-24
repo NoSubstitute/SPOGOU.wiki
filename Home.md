@@ -12,7 +12,7 @@ Old script version
 
 You can create a copy of this and use that internally. No need to come back here again. Unless you're interested in future updated versions of the script, of course. :-)
 
-#Wiki hasn't been updated with addon instructions (yet), as they are inside the addon, and shouldn't need to be explained here.
+# Wiki hasn't been updated with addon instructions (yet), as they are inside the addon, and shouldn't need to be explained here.
 
 ### When you want to create a list of credentials
 1. Click the link with a delegated admin (often superadmin) account, and create a copy of this original.
