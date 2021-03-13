@@ -5,10 +5,10 @@ How to set passwords on many users (a class or an entire school year) provided o
 ### Link to copyable SPOGOU.
 
 New addon version
-[SPOGOU addon template](https://docs.google.com/spreadsheets/d/1euTRVC-q2hyZFwrkc6Au7-QygkyVQGepPYLJDBsxmpo/copy)
+[SPOGOU addon template](https://docs.google.com/spreadsheets/d/1MVxbj93TqvlIXIyazQ90y7KKX8h8nOobSyTHCfLVqhs/copy)
 
 Old script version
-[SPOGOU script template](https://docs.google.com/spreadsheets/d/1BkyJwVIzKlzCPb7KmeOSiQWB_iwbXft2MwYXgqGCjBk/copy)
+[SPOGOU script template](https://docs.google.com/spreadsheets/d/1-JfJFWl1a7a7tqnU0MAUJPlpZXvfzQtzbLILIG_Hfd8/copy)
 
 You can create a copy of this and use that internally. No need to come back here again. Unless you're interested in future updated versions of the script, of course. :-)
 
